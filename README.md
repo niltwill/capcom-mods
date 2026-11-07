@@ -4,16 +4,15 @@
 
 ### Kiup's Music Mod
    - **AAIC - Kiup's Music Mod** (installer)<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZvt4rZs53GwdnwsTJmESAaLS3p7Q2APjnX)
+[Mega.nz](https://mega.nz/file/tHVmFYQY#M06KSgZqp4hbLgD29DTQ7LpWp8xx5HuBqrpliTZf1BQ)
    - **AAIC - Kiup's Music Mod** (ZIP)<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZat4rZY94d5tfKT905uhLVt7EH87ia7nX0)
+[Mega.nz](https://mega.nz/file/RPcyzbBQ#tTYh64kjQ2ojbxmrqaijmpt4ZeXsmstiSt7g11scNCg)
 
 ### JTPaper's Music Mod
    - **AAIC - JTPaper's Music Mod** (installer)<br>
 [IceDrive](https://icedrive.net/s/61N7Qv14R2wwywBxCNV4x383N58v)<br>
 [Mega.nz](https://mega.nz/file/FfNyyZDR#dQrTNCc8kbftql7-__ZKybFUxMMCdOkgsnZsFjR2EfQ)
    - **AAIC - JTPaper's Music Mod** (ZIP)<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZW64rZEanv3UKKLryjkEYKtg2XX8J9DFH7)<br>
 [Mega.nz](https://mega.nz/file/8OtAAKwa#6xgayLiMt5gIttDJNAvGwoBCU9cTVfs6qFfa9j5N9fs)
 
 ### Other music mods
@@ -34,7 +33,7 @@
 
 ### Kiup's Music Mod
    - **AAIC - Kiup's Music Mod**<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZ464rZTk1HAVE6kgjOG9XHHecQsVRqj1qV)
+[Mega.nz](https://mega.nz/file/EOUBgJqK#RXuipyBAyJAU2rG_ncm6DpJx1L5tpYWV0iLHUSJBgK8)
 
 ### JTPaper's Music Mod
    - **AAIC - JTPaper's Music Mod**<br>
@@ -69,9 +68,9 @@
 [IceDrive](https://icedrive.net/s/tT5yXj6xBZ9DbAC16WaR34yuYNBa)<br>
 [Mega.nz](https://mega.nz/file/1HVhgTwA#jIg7F0ItHcKI00lX5LAfqNPVhV9igqhkoAjRERkXTh8)
    - **AJ:AA - Kiup's Music Mod (AJ:AA)** (for remastered AJ:AA tracks)<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZ1lPrZ9XpEIiilWALtcdoS5B0hCQGGiG57)
+[Mega.nz](https://mega.nz/file/wW8RUBbI#-8V_-hFGBlGiPjgq7qZDm-yXKwVrqdhdjsl-YhN1TTg)
    - **AJ:AA - Kiup's Music Mod (PW:AA)** (for remastered PW:AA tracks in AJ:AA)<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZelPrZvAak3Cid3hSCfAEk9DEvAXu0N7ry)
+[Mega.nz](https://mega.nz/file/Qb810LBL#3pWNfzllr1qPQ16hrQKGPmMDgY99TkJMiuLi1gMmPIc)
    - **AJ:AA - JTPaper's Music Mod (AJ:AA)** (for remastered AJ:AA tracks)<br>
 [IceDrive](https://icedrive.net/s/FthS6P4bD7R8fkZjCwz9TTBw2haT)<br>
 [Mega.nz](https://mega.nz/file/QC1SQYKT#t-d4z_ZdHAgr5AQBLFSuJdiHHvo7L0yViwulgeTsPGY)
@@ -98,9 +97,9 @@
 [IceDrive](https://icedrive.net/s/2PwC6GgQF3vTWtX8Z3DGz58D1A1C)<br>
 [Mega.nz](https://mega.nz/file/9HFClCZY#HiK0qAH7LqBYEALla2x2tFGuTHJGS964wl3C9PFy1vk)
    - **AJ:AA - Kiup's Music Mod (AJ:AA)** (for remastered AJ:AA tracks)<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZClPrZhMtnmYvYEFLrhIu63oXKQ5923WUX)
+[Mega.nz](https://mega.nz/file/BDEHCADJ#Eu1XbgW-A1S6nVfa8q6to6EfVUz355qxNC0tY61ur2E)
    - **AJ:AA - Kiup's Music Mod (PW:AA)** (for remastered PW:AA tracks in AJ:AA)<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZwlPrZBAf65cEn8DXivVLi70OFUXKVFAK7)
+[Mega.nz](https://mega.nz/file/sWk1TSbS#BIRm9LRDosD4X8sxsaGnkrPZfzDKfkhiVMW4zRqlqpA)
    - **AJ:AA - JTPaper's Music Mod (AJ:AA)** (for remastered AJ:AA tracks)<br>
 [IceDrive](https://icedrive.net/s/yyaDxZ6SAY4k2263QAF6vh2F2SWk)<br>
 [Mega.nz](https://mega.nz/file/haM10Lia#4dwEK3iYvDlGLf4sA82dqwoOB71ySRT-dSG8jXtbeJ4)
@@ -152,16 +151,15 @@
 [IceDrive](https://icedrive.net/s/gyST6ZWXFvSY7266zFF1Ph4axwwS)<br>
 [Mega.nz](https://mega.nz/file/Ne8hDSwK#g7gK2xMKL3iWJE_hLbls4gEMSALc0aS0YbInUOyvxT8)
    - **Nintendo Switch** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZ9E4rZ02VNppztguReLGpr7LoGFfPrHHNy)<br>
 [Mega.nz](https://mega.nz/file/YOdkSbKb#h065rwosvRjKpMYI2D5uWDFfRqN2utlEOARyp6fZMLY)
 
 ## Kiup's Remastered OST
    - **PC (Steam)** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZrI4rZupNQ8BntCULqPPcFQEmXyLTJnU1X)
+[Mega.nz](https://mega.nz/file/NT9njLBQ#R-Tuf5Miz_6lPqo5G4DE1rnWcVb5_40pnZuGh--ARIs)
    - **Nintendo 3DS** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZnl4rZjJa5I9DFn8XGlObAhzDsF0G9wahV)
+[Mega.nz](https://mega.nz/file/BXEzDJ7I#JXy5J0IyCIJF0lD7WYC1_LKwocAtdXKUMj06Ohd87Us)
    - **Nintendo Switch** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZ7A4rZjm9JMQubH8fnuVuBKrkvUzhniGQX)
+[Mega.nz](https://mega.nz/file/sG8nBYiR#zzU5dd_Vv1hxhmr202_ciCgnnbwotsJNR-p9ELCgN5E)
 
 ## JTPaper's Remastered OST
    - **PC (Steam)** music mod<br>
@@ -171,7 +169,7 @@
 [Google Drive](https://drive.google.com/file/d/1ljzJ6gPfOEBqljka7OverlHkCW_xSFpY/view?usp=sharing)<br>
 [MediaFire](https://www.mediafire.com/file/eshpr4ntbp5axph/PWAAT_JTPaper%2527s_MusicMod_%2528Nintendo3DS%2529.zip/file)<br>
    - **Nintendo Switch** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZiO4rZhyuJurK6boLniwRqYlcoFm50Ss67)<br>
+[Mega.nz](https://mega.nz/file/VTFi0CTT#u3PH4eGnXg-quhgcKdvn2fPD2_whjvLvZ8HZMAB5Tao)<br>
 [MediaFire](https://www.mediafire.com/file/7vrwc6qtgkv038w/PWAAT_JTPaper_MusicMod_NintendoSwitch.zip/file)
 
 ## Benlinlin's Remastered OST
@@ -182,7 +180,7 @@
 [Google Drive](https://drive.google.com/file/d/1eyACHrSfsB2S6Krter-8l0toeaoTVtfl/view?usp=sharing)<br>
 [MediaFire](https://www.mediafire.com/file/ny47ic94u4r2w6f/PWAAT_Benlinlin_MusicMod_%2528Nintendo_3DS%2529.zip/file)<br>
    - **Nintendo Switch** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZOI4rZyyg1Ny5p3J0O12xXqhaRCun35A3V)<br>
+[Mega.nz](https://mega.nz/file/AGdVTC6J#YjBt9cD5D9-ctfhnUVGyKLxbhm6-O9BARNGHv6xQqIg)<br>
 [MediaFire](https://www.mediafire.com/file/tb2r1s2vao28a14/PWAAT_Benlinlin_MusicMod_NintendoSwitch.zip/file)
 
 ## jattello's Remastered OST
@@ -193,7 +191,7 @@
 [Google Drive](https://drive.google.com/file/d/1ECHz3dbJGQ5FGer8Zwg-dWkRYdXO_n_T/view?usp=sharing)<br>
 [MediaFire](https://www.mediafire.com/file/oolk1l3sct1pxnb/PWAAT_jattello%2527s_MusicMod_%2528Nintendo3DS%2529.zip/file)<br>
    - **Nintendo Switch** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZ6I4rZ3wYKHTPxzXQrp7iE3iwDau21PCpy)<br>
+[Mega.nz](https://mega.nz/file/ITMBEBoC#Ma9O_OScekx5WNI7FEj_LO5czIOiDHEQ3FGhb5B0C6U)<br>
 [MediaFire](https://www.mediafire.com/file/9dyvg1m47ha3x8d/PWAAT_jattello_MusicMod_NintendoSwitch.zip/file)
 
 ## Zinle's Remastered OST
@@ -204,7 +202,7 @@
 [Google Drive](https://drive.google.com/file/d/15Elb5C4tU4iO9sptJDTiVe9QWUpKm-Oz/view?usp=sharing)<br>
 [MediaFire](https://www.mediafire.com/file/5lsd69gv7k9w7x4/PWAAT_Zinle%2527s_MusicMod_%2528Nintendo3DS%2529.zip/file)<br>
    - **Nintendo Switch** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZdI4rZ8IrG3e0GYVLEbkXPHOm1pQdpg7aX)<br>
+[Mega.nz](https://mega.nz/file/4OFnSazQ#mCl5wOHyTt3M7a5O_6yVewFXOS0AB2kJ8W84HCaVbDk)<br>
 [MediaFire](https://www.mediafire.com/file/1nccbqtvxk4mvuw/PWAAT_Zinle_MusicMod_NintendoSwitch.zip/file)
 
 ## niltwill's resources
@@ -215,7 +213,7 @@
 [Google Drive](https://drive.google.com/file/d/1me3D8qP96KZ6fky6zO0XG970jp_UYaqt/view?usp=sharing)<br>
 [MediaFire](https://www.mediafire.com/file/k3bd57llj4c31dj/PWAAT_Nokia_Ringtones_%2528Nintendo3DS%2529.zip/file)<br>
    - **Nintendo Switch** Nokia Ringtones (music mod)<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZjU4rZYGefD7PCCFyMNUjYGTR2tSzEv4zV)<br>
+[Mega.nz](https://mega.nz/file/NKdHgRgA#VkWEvHzj74P94QNxcujKII-TobfCAw58vntqLEjg9ZA)<br>
 [MediaFire](https://www.mediafire.com/file/pqusk0htckp7rj0/PWAAT_Nokia_Ringtones_NintendoSwitch.zip/file)
    - **PC (Steam, Windows)** Save Editor (only tested on PC version)<br>
 [Google Drive](https://drive.google.com/file/d/10THldkydMM9AZ13LyP_TS7ttHC1pQSDS/view?usp=sharing)<br>
@@ -243,9 +241,9 @@
 # ![Apollo Justice: Ace Attorney icon](/ajaa.ico) Apollo Justice: Ace Attorney
 ## Kiup's Remastered OST
    - **Android** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZdjBrZOgI4OR3UeVbTGHgrkQRmL46oUJI7)
+[Mega.nz](https://mega.nz/file/YelVQboB#pSV3W5IrFY4R2I9v8A9ReBaZ9CYTqig9WxPGDIcp83Q)
    - **Nintendo 3DS** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZtjBrZ3VpeA2w53bfwLJ6FROyhUHYLktGy)
+[Mega.nz](https://mega.nz/file/UKFh2DzS#YR5_xaepVpvkhXOpMYeIqobmZOa07_GlDJsTqbPps88)
 
 ## JTPaper's Remastered OST
    - **Android** music mod<br>
@@ -260,22 +258,22 @@
 # ![Ace Attorney Investigations icon](/aai.ico) Ace Attorney Investigations
 ## Kiup's Remastered OST
    - **Android** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZlGqrZz4twEwRohNjdGxnAa06ca8N29JB7)
+[Mega.nz](https://mega.nz/file/kaVwnKCa#OJK_zpHV1Q1141of_9p-XRjKohFnQw6VTrCRSRmaJWc)
 
 ## JTPaper's Remastered OST
    - **Android** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZMI4rZh68sagNzc3JochATunwO9yQQbhIV)<br>
+[Mega.nz](https://mega.nz/file/ZPdAVajB#9NVW3R7azAjm0iVg2PQhMXxs5fQpdnEHLmuKFIIBNno)<br>
 [MediaFire](https://www.mediafire.com/file/aufygi8dskp55wx/AAI_JTPaper_MusicMod_%2528Android%2529.zip/file)<br>
 - - - -
 
 # ![Ace Attorney Investigations 2 icon](/aai2.ico) Ace Attorney Investigations 2
 ## Kiup's Remastered OST
    - **Android** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZUGqrZaRDQlCTXItzTttxgRelGu7mc4VWV)
+[Mega.nz](https://mega.nz/file/UG1nxRYA#yoH8q_iu8GXTicXBn7D-b36owKEZgYnyAy35MF74kBw)
 
 ## JTPaper's Remastered OST
    - **Android** music mod<br>
-[pCloud](https://e.pcloud.link/publink/show?code=XZCI4rZswlhqzSWiuL0Vj7YFrblUHytuPRX)<br>
+[Mega.nz](https://mega.nz/file/UD9hAR6C#9SuxMR4nYhy8I0NFht3JG7XJaZ_aHKUAxVAXOIKPZqs)<br>
 [MediaFire](https://www.mediafire.com/file/ifot2zk8gj62kf3/AAI2_JTPaper%2527s_Music_Mod_%2528Android%2529.zip/file)<br>
 
 [^1]: Higher quality Japanese voice clips (audio), sounds such as "Objection!", "Hold it!", "Take that!", as the game uses GBA quality for these.
